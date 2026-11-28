@@ -18,32 +18,49 @@ file in sync with what is entered in Partner Center so a resubmission does not s
 
 Share one mouse and keyboard across your Windows PCs.
 
-Put two or more computers side by side, move the mouse to the edge of the screen and it carries on
-to the next PC, keyboard included. There is nothing to plug in and no server to run: RoboMouse finds
-the other machines on your network and connects to them directly.
+Put two or more computers side by side, move the mouse to the edge of the screen, and it carries on to the next PC — keyboard and all. There's nothing to plug in and no server to run. RoboMouse finds the other computers on your network and connects to them directly, encrypted end to end.
 
-- **Move between PCs like they are one desktop.** Drag a peer screen onto the edge it sits on in the
-  layout view. Your pointer settings apply on each machine, so it always feels native.
-- **Shared clipboard.** Copy text or an image on one PC and paste it on another.
-- **Copy files, too.** Copy files on one machine and paste them in Explorer on the other. They
-  transfer directly between the two, and only when you paste.
-- **Private by design.** PCs pair with a generated code, then recognise each other by their identity
-  keys; every connection is encrypted end to end. Nothing is sent to the internet and there is no account.
-- **Stays out of the way.** Runs from the tray. The icon's colour shows what it is doing, and a hotkey
-  turns sharing on or off or brings the mouse back if you get stuck on another screen.
-- **A brief glow marks the edge the mouse came in on**, so you always know which screen you are on.
+• Move between PCs like one desktop. Drag every monitor of every PC to where it sits on your desk, even with different sizes and scaling. The cursor crosses wherever two screens touch, and your own pointer speed, acceleration and keyboard layout apply on every machine.
+• Easy pairing. A setup wizard walks you through the first connection with a generated pairing code.
+• Private by design. Once paired, PCs recognise each other by their identity keys, and every connection is encrypted end to end. Nothing is sent to the internet, and there's no account.
+• Shared clipboard. Copy text or an image on one PC and paste it on another. Choose which PCs share it.
+• Copy files across. Copy files on one machine and paste them in Explorer on the other. They stream directly between the two, only when you paste.
+• No accidental crossings. Optionally make the mouse push past the edge, keep corners free for Close and Start, need a double push or a held key, or stay put while a game or video is full screen.
+• Hotkeys. Jump straight to any PC, lock the cursor to its screen, or bring it back if you get stuck.
+• Lock together. Lock all your PCs at once, or have them follow the main PC's lock and screen saver.
+• Sleep together. Other PCs can follow the main PC's display and sleep, and Wake-on-LAN wakes a sleeping PC when you push the mouse towards it.
+• Wrap-around edges. Optionally, pushing through the far edge comes out on the other side.
+• Stays out of the way. Runs from the system tray, and a hotkey turns sharing on or off.
 
-RoboMouse is free and open source.
+RoboMouse is free and open source. It runs as a normal user and needs no special setup. Every PC must run the same version of RoboMouse.
 
-## Short description (Store "product description" summary, under 200 characters)
+## Short description
 
-Move your mouse to the edge of the screen to control another PC. Shares the keyboard, clipboard and
-files over your own network, encrypted, with no server or account.
+Share one mouse, keyboard, clipboard and files across your Windows PCs. Move to the edge of the screen and keep going — encrypted over your own network, with no server and no account. Free and open source.
 
-## What's new (first submission)
+## Product features
 
-First release: mouse and keyboard sharing between Windows PCs, clipboard and file sharing, pairing
-code encryption, drag-to-arrange screen layout, start with Windows.
+- Share one mouse and keyboard between PCs
+- Move across screens by hitting the edge
+- Arrange every monitor of every PC by dragging
+- Shared clipboard for text and images
+- Copy and paste files between machines
+- Choose which PCs share the clipboard
+- Setup wizard for pairing your first PC
+- Encrypted, with each PC's identity verified
+- No account, no server, no internet
+- Guards against switching screens by accident
+- Hotkeys to jump to a PC or lock the cursor
+- Lock all PCs at once or follow the main PC's lock
+- Wake-on-LAN and follow the main PC's sleep
+- Runs quietly in the system tray
+
+## What's new (1.3.2 submission; the Store went from 1.3.0 to 1.3.2)
+
+• Wake-on-LAN now reaches a PC on another subnet, behind a router.
+• New Licenses section on the About page, with RoboMouse's MIT license and the notices of the open-source components it includes. Both now ship with the app.
+
+Coming from a version before 1.3? 1.3 uses a new, more secure connection. Update RoboMouse on every PC; older versions can't connect to it.
 
 ## Search terms
 
@@ -86,11 +103,7 @@ normal user, so there is no UAC prompt at launch and nothing to justify to the r
 
 ## Notes for certification testers
 
-> RoboMouse shares the mouse and keyboard between two or more PCs on the same network, so a single
-> test machine can only exercise the settings window and the tray icon. To test sharing: install on
-> two PCs on one network, open Settings on each, enter the same pairing code on both under Network,
-> then on one PC open the Peers page, select the other PC under "Found on this network" and click
-> "Add selected". Moving the mouse off the chosen edge of the screen then controls the other PC.
+> RoboMouse shares a mouse and keyboard between two or more Windows PCs on the same local network, so full testing needs a second PC running RoboMouse. On a single PC it starts, opens the pairing wizard (or Settings), and then runs from the system tray. No account or sign-in is required. It makes no internet connections.
 
 ## Submission checklist
 
