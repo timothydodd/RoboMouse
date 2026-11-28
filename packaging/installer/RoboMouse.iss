@@ -77,6 +77,10 @@ CloseApplications=no
 [Files]
 #ifndef ServiceOnly
 Source: "{#StageDir}\app\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs
+#else
+; The app's publish folder already carries these two; the service-only install takes them from the repo.
+Source: "..\..\LICENSE"; DestDir: "{app}"; DestName: "LICENSE.txt"; Flags: ignoreversion
+Source: "..\..\THIRD-PARTY-NOTICES.txt"; DestDir: "{app}"; Flags: ignoreversion
 #endif
 Source: "{#StageDir}\service\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs
 

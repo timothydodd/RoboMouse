@@ -105,6 +105,11 @@ publishes a GitHub Release with:
 
 The unsigned MSIX for Partner Center is a workflow artifact, not part of the release.
 
+Every package carries `LICENSE.txt` and `THIRD-PARTY-NOTICES.txt` beside the executable (the app
+project copies them from the repository root; the service-only installer takes them directly).
+When a package is added, removed or moves to a new major version, update
+`THIRD-PARTY-NOTICES.txt` with that component's current license text.
+
 The version comes from the tag (`v1.2.3` becomes assembly 1.2.3 and package 1.2.3.0). The
 `<Version>` in the csproj files is only the fallback for local builds; bump it when tagging.
 

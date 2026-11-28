@@ -23,7 +23,7 @@ machines find each other on your network and connect directly, encrypted.
 
 ## Install
 
-Windows 10/11. No .NET runtime needed. Current version: **1.3.1**, from the
+Windows 10/11. No .NET runtime needed. Current version: **1.3.2**, from the
 [latest release](https://github.com/timothydodd/RoboMouse/releases/latest).
 
 | Download | What it is |
@@ -131,4 +131,6 @@ Neither opens anything on a network Windows treats as Public.
 
 ## License
 
-MIT. Issues and pull requests are welcome.
+MIT, see [LICENSE](LICENSE). The components RoboMouse includes are listed with their licenses in
+[THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt); both files ship with every download.
+Issues and pull requests are welcome.

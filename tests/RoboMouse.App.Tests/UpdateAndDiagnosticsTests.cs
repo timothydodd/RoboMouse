@@ -107,6 +107,28 @@ public class UpdateCheckerTests
     }
 
     [Fact]
+    public void AboutPage_OpensTheShippedLicenseFiles_OrGitHubWhenMissing()
+    {
+        var folder = Path.Combine(Path.GetTempPath(), $"robomouse-about-{Guid.NewGuid():N}");
+        Directory.CreateDirectory(folder);
+        try
+        {
+            File.WriteAllText(Path.Combine(folder, AboutPageViewModel.NoticesFile), "notices");
+            var dialogs = new FakeDialogs();
+            var page = new AboutPageViewModel(dialogs, new AppState(), null, () => new DiagnosticsSources("", null, ""), new Version(1, 3, 2), folder);
+
+            page.OpenNoticesCommand.Execute(null);
+            page.OpenLicenseCommand.Execute(null);
+
+            Assert.Equal(new[] { Path.Combine(folder, AboutPageViewModel.NoticesFile), AboutPageViewModel.LicenseUrl }, dialogs.Opened);
+        }
+        finally
+        {
+            Directory.Delete(folder, true);
+        }
+    }
+
+    [Fact]
     public void AppState_RoundTrips()
     {
         var path = Path.Combine(Path.GetTempPath(), $"robomouse-appstate-{Guid.NewGuid():N}.json");

@@ -68,6 +68,15 @@
                          Description="Saves a zip to attach to a bug report: the logs, the settings with the pairing code removed, the RoboMouse and Windows versions, and the monitor layout.">
         <Button Content="Export…" Command="{Binding ExportDiagnosticsCommand}" AutomationProperties.Name="Export diagnostics" />
       </views:SettingCard>
+
+      <TextBlock Classes="section" Text="Licenses" />
+      <views:SettingCard Header="Open-source licenses"
+                         Description="RoboMouse is open source under the MIT license and includes other open-source components.">
+        <StackPanel Orientation="Horizontal" Spacing="8">
+          <Button Content="License" Command="{Binding OpenLicenseCommand}" AutomationProperties.Name="Open the RoboMouse license" />
+          <Button Content="Third-party notices" Command="{Binding OpenNoticesCommand}" AutomationProperties.Name="Open the third-party notices" />
+        </StackPanel>
+      </views:SettingCard>
     </StackPanel>
   </ScrollViewer>
 

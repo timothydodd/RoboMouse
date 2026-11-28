@@ -30,8 +30,18 @@ public sealed partial class AboutPageViewModel : PageViewModel
 
     public bool HasUpdate => UpdatePageUrl != null;
 
-    public AboutPageViewModel(IDialogService dialogs, AppState state, UpdateChecker? updates, Func<DiagnosticsSources> diagnostics, Version version)
+    public const string LicenseFile = "LICENSE.txt";
+    public const string NoticesFile = "THIRD-PARTY-NOTICES.txt";
+    public const string LicenseUrl = "https://github.com/timothydodd/RoboMouse/blob/main/LICENSE";
+    public const string NoticesUrl = "https://github.com/timothydodd/RoboMouse/blob/main/THIRD-PARTY-NOTICES.txt";
+
+    private readonly string _appFolder;
+
+    /// <param name="appFolder">Where the license files ship, beside the executable (tests pass their own).</param>
+    public AboutPageViewModel(IDialogService dialogs, AppState state, UpdateChecker? updates, Func<DiagnosticsSources> diagnostics, Version version,
+        string? appFolder = null)
     {
+        _appFolder = appFolder ?? AppContext.BaseDirectory;
         _dialogs = dialogs;
         _state = state;
         _updates = updates;
@@ -78,6 +88,19 @@ public sealed partial class AboutPageViewModel : PageViewModel
 
     [RelayCommand]
     private void OpenReleasePage() => _dialogs.Open(UpdatePageUrl ?? UpdateChecker.ReleasesPage);
+
+    [RelayCommand]
+    private void OpenLicense() => OpenShipped(LicenseFile, LicenseUrl);
+
+    [RelayCommand]
+    private void OpenNotices() => OpenShipped(NoticesFile, NoticesUrl);
+
+    /// <summary>Opens the copy installed beside the executable, or the one on GitHub when it is missing.</summary>
+    private void OpenShipped(string file, string url)
+    {
+        var path = Path.Combine(_appFolder, file);
+        _dialogs.Open(File.Exists(path) ? path : url);
+    }
 
     [RelayCommand]
     private void OpenLogFolder() => _dialogs.Open(_diagnostics().DataFolder);

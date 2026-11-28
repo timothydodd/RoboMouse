@@ -131,6 +131,9 @@ Test-Service $fullDir 'full install'
 Test-DataDir
 Test-FirewallRules $true
 Check (Test-Path 'HKLM:\SYSTEM\CurrentControlSet\Services\EventLog\Application\RoboMouseService') 'event log source registered'
+foreach ($file in 'LICENSE.txt', 'THIRD-PARTY-NOTICES.txt') {
+    Check (Test-Path (Join-Path $fullDir $file)) "$file installed beside the app"
+}
 
 Write-Host 'Upgrade over itself'
 Check ((Invoke-Setup $Installer) -eq 0) 'reinstall exits 0'
@@ -142,6 +145,9 @@ if ($ServiceInstaller) {
     Check ((Invoke-Setup $ServiceInstaller) -eq 0) 'service-only install exits 0'
     Test-Service $fullDir 'both installed (the full install owns the running copy)'
     Check ((Get-ServiceConfig) -match '--package-family') 'service also trusts the Store app'
+    foreach ($file in 'LICENSE.txt', 'THIRD-PARTY-NOTICES.txt') {
+        Check (Test-Path (Join-Path $serviceOnlyDir $file)) "$file installed with the service-only install"
+    }
 
     Write-Host 'Uninstall the full install; the service must stay for the Store app'
     Invoke-Uninstall $fullDir
