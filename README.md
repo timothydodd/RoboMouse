@@ -128,9 +128,17 @@ Neither opens anything on a network Windows treats as Public.
 - [Desktop service](docs/desktop-service.md) - UAC and lock screen support, security boundary
 - [Building and releasing](docs/building.md) - build from source, installers, Store package, CI/CD
 - [Privacy policy](docs/privacy.md)
+- [Contributing](CONTRIBUTING.md) - issues welcome, pull requests not accepted for now
 
 ## License
 
 MIT, see [LICENSE](LICENSE). The components RoboMouse includes are listed with their licenses in
 [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt); both files ship with every download.
-Issues and pull requests are welcome.
+
+## Contributing
+
+Bug reports, questions and suggestions are welcome as
+[issues](https://github.com/timothydodd/RoboMouse/issues). For security reasons, pull requests are
+not being accepted at the moment. Please report security problems privately with
+[Report a vulnerability](https://github.com/timothydodd/RoboMouse/security/advisories/new), not in
+a public issue. See [CONTRIBUTING.md](CONTRIBUTING.md).
