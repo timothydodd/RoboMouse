@@ -6,7 +6,7 @@ each as published by its authors.
 
 Components:
 
-  1. Avalonia 12.1.2 (Avalonia, Avalonia.Desktop, Avalonia.Themes.Fluent, Avalonia.Win32, Avalonia.Skia, Avalonia.HarfBuzz, Avalonia.Native, Avalonia.X11, Avalonia.FreeDesktop, Avalonia.Remote.Protocol)
+  1. Avalonia 12.1.2 (Avalonia, Avalonia.Desktop, Avalonia.Themes.Fluent, Avalonia.Win32, Avalonia.Skia, Avalonia.HarfBuzz, Avalonia.Native, Avalonia.X11, Avalonia.FreeDesktop, Avalonia.FreeDesktop.AtSpi, Avalonia.Remote.Protocol)
   2. Third-party code included in Avalonia
   3. Avalonia.BuildServices
   4. ANGLE (Avalonia.Angle.Windows.Natives, av_libglesv2.dll)
@@ -24,7 +24,7 @@ Components:
  16. Third-party code included in the .NET runtime
 
 ================================================================================
-1. Avalonia 12.1.2 (Avalonia, Avalonia.Desktop, Avalonia.Themes.Fluent, Avalonia.Win32, Avalonia.Skia, Avalonia.HarfBuzz, Avalonia.Native, Avalonia.X11, Avalonia.FreeDesktop, Avalonia.Remote.Protocol)
+1. Avalonia 12.1.2 (Avalonia, Avalonia.Desktop, Avalonia.Themes.Fluent, Avalonia.Win32, Avalonia.Skia, Avalonia.HarfBuzz, Avalonia.Native, Avalonia.X11, Avalonia.FreeDesktop, Avalonia.FreeDesktop.AtSpi, Avalonia.Remote.Protocol)
 https://github.com/AvaloniaUI/Avalonia
 ================================================================================
 
